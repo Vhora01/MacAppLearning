@@ -11,7 +11,9 @@ import SwiftUI
 struct DemoAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeScreen()
+                .environmentObject(RouteSettings(route: .withOutLogin(.signIn)))
+//            ProductListScreen()
         }
     }
 }

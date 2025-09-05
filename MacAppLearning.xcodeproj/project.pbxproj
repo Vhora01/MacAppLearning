@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		CDD5CB952E6AD17500857756 /* DemoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DemoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDD5CB952E6AD17500857756 /* MacAppLearning.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacAppLearning.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		CDD5CB972E6AD17500857756 /* DemoApp */ = {
+		CDD5CB972E6AD17500857756 /* MacAppLearning */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = DemoApp;
+			path = MacAppLearning;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		CDD5CB8C2E6AD17500857756 = {
 			isa = PBXGroup;
 			children = (
-				CDD5CB972E6AD17500857756 /* DemoApp */,
+				CDD5CB972E6AD17500857756 /* MacAppLearning */,
 				CDD5CB962E6AD17500857756 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		CDD5CB962E6AD17500857756 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				CDD5CB952E6AD17500857756 /* DemoApp.app */,
+				CDD5CB952E6AD17500857756 /* MacAppLearning.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		CDD5CB942E6AD17500857756 /* DemoApp */ = {
+		CDD5CB942E6AD17500857756 /* MacAppLearning */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CDD5CBA42E6AD17700857756 /* Build configuration list for PBXNativeTarget "DemoApp" */;
+			buildConfigurationList = CDD5CBA42E6AD17700857756 /* Build configuration list for PBXNativeTarget "MacAppLearning" */;
 			buildPhases = (
 				CDD5CB912E6AD17500857756 /* Sources */,
 				CDD5CB922E6AD17500857756 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				CDD5CB972E6AD17500857756 /* DemoApp */,
+				CDD5CB972E6AD17500857756 /* MacAppLearning */,
 			);
-			name = DemoApp;
+			name = MacAppLearning;
 			packageProductDependencies = (
 			);
 			productName = DemoApp;
-			productReference = CDD5CB952E6AD17500857756 /* DemoApp.app */;
+			productReference = CDD5CB952E6AD17500857756 /* MacAppLearning.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = CDD5CB902E6AD17500857756 /* Build configuration list for PBXProject "DemoApp" */;
+			buildConfigurationList = CDD5CB902E6AD17500857756 /* Build configuration list for PBXProject "MacAppLearning" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				CDD5CB942E6AD17500857756 /* DemoApp */,
+				CDD5CB942E6AD17500857756 /* MacAppLearning */,
 			);
 		};
 /* End PBXProject section */
@@ -248,22 +248,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = DemoApp/DemoApp.entitlements;
+				CODE_SIGN_ENTITLEMENTS = MacAppLearning/MacAppLearning.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"DemoApp/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"MacAppLearning/Preview Content\"";
 				DEVELOPMENT_TEAM = FNWN2U87WS;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MacAppLearning/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.Presentation.DemoApp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Presentation.MacAppLearning;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -275,22 +277,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = DemoApp/DemoApp.entitlements;
+				CODE_SIGN_ENTITLEMENTS = MacAppLearning/MacAppLearning.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"DemoApp/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"MacAppLearning/Preview Content\"";
 				DEVELOPMENT_TEAM = FNWN2U87WS;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MacAppLearning/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.Presentation.DemoApp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Presentation.MacAppLearning;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -300,7 +304,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		CDD5CB902E6AD17500857756 /* Build configuration list for PBXProject "DemoApp" */ = {
+		CDD5CB902E6AD17500857756 /* Build configuration list for PBXProject "MacAppLearning" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CDD5CBA22E6AD17700857756 /* Debug */,
@@ -309,7 +313,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CDD5CBA42E6AD17700857756 /* Build configuration list for PBXNativeTarget "DemoApp" */ = {
+		CDD5CBA42E6AD17700857756 /* Build configuration list for PBXNativeTarget "MacAppLearning" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CDD5CBA52E6AD17700857756 /* Debug */,
